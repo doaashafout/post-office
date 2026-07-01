@@ -1,0 +1,54 @@
+.notification-page {
+    background-color: #f4f4f9;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+  }
+  
+  .container-notify {
+    max-width: 800px;
+    margin: auto;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 20px;
+    border-radius: 8px;
+  }
+  
+  .notification-header h1 {
+    color: #333;
+    text-align: center;
+  }
+  
+  .notifcation-container {
+    margin-top: 20px;
+    max-height: 400px;
+    overflow-y: auto;
+  }
+  
+  .notification-card {
+    border-top: 2px solid #007bff;
+    padding: 15px;
+    background-color: #ffffff;
+  }
+  
+  .description-notify {
+    color: #666;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .notify-tr:hover {
+    background-color: #f9f9f9;
+  }
+  
+  .notify-td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  table tbody tr:last-child .notify-td {
+    border-bottom: none;
+  }
+  
